@@ -1,0 +1,15 @@
+{
+	"name": "tim-talks-welcomer",
+	"version": "0.1.0",
+	"description": "Welcomes people who join #tim-talks",
+	"main": "app.js",
+	"type": "module",
+	"scripts": {
+		"start": "node --env-file=.env app.js",
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"license": "MIT",
+	"dependencies": {
+		"@slack/bolt": "^4.2.0"
+	}
+}
